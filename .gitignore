@@ -1,0 +1,15 @@
+data/
+*.pyc
+__pycache__/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.db
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+.DS_Store
